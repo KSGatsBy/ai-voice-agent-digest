@@ -1,5 +1,7 @@
 # AI 语音 Agent 前沿资讯看板 (`ai-voice-agent-digest`)
 
+🔗 **在线预览 Live Demo**：https://ksgatsby.github.io/ai-voice-agent-digest/
+
 单文件、零依赖、可离线运行的 **AI 语音与 Voice Agent 行业情报看板**，聚焦 ASR、VAD、口语清洗、端侧语音、TTS 音色克隆与 Voice Agent 竞品动态。
 
 ## 核心特性
