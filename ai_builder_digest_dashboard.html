@@ -5125,7 +5125,7 @@
     let currentSearchQuery = '';
     let currentFallbackInfo = null; // { requestedDate, actualDate } | null
     const allAvailableDates = Object.keys(dailyDatabase).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().reverse();
-    const defaultTodayDate = allAvailableDates[0] || '2026-12-16';
+    let defaultTodayDate = allAvailableDates[0] || '2026-12-16';
     let digestData = dailyDatabase[defaultTodayDate];
 
     let currentSectionTab = 'all'; // 'all' | 'highlights' | 'competitors' | 'thematic' | 'rankings'
@@ -6620,17 +6620,37 @@ ${itemSummaries}`;
       provider: localStorage.getItem("llm_api_provider") || window.PRESET_PROVIDER
     };
 
+    async function loadDynamicDailyUpdates() {
+      if (location.protocol === 'file:') return;
+      try {
+        const res = await fetch('data/daily-updates.json', { cache: 'no-store' });
+        if (!res.ok) return;
+        const payload = await res.json();
+        const updates = (payload && typeof payload.daily === 'object' && payload.daily) ? payload.daily : payload;
+        if (!updates || typeof updates !== 'object') return;
+        Object.keys(updates).forEach(dateKey => {
+          if (/^\d{4}-\d{2}-\d{2}$/.test(dateKey) && updates[dateKey] && typeof updates[dateKey] === 'object') {
+            dailyDatabase[dateKey] = updates[dateKey];
+          }
+        });
+      } catch (err) {
+        console.warn('Dynamic daily updates unavailable, using embedded baseline:', err);
+      }
+    }
+
     let dashboardInitialized = false;
-    function initDashboard() {
+    async function initDashboard() {
       if (dashboardInitialized) return;
       dashboardInitialized = true;
 
       applySavedTheme();
+      await loadDynamicDailyUpdates();
       buildWeeklySelectOptions();
 
       const ascDates = getSortedDailyDatesAsc();
       const latestDate = ascDates[ascDates.length - 1] || '2026-12-16';
       const earliestDate = ascDates[0] || '2026-11-01';
+      defaultTodayDate = latestDate;
 
       const picker = document.getElementById('datePicker');
       if (picker) {
