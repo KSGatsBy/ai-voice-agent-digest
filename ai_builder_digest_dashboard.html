@@ -5813,7 +5813,7 @@
             </div>
           ` : '';
 
-          const categoryHtml = item.category ? `<span class="card-category">${escapeHtml(item.category.replace(/^[💡🛠🚀📦]\s*/, ''))}</span>` : '';
+          const categoryHtml = item.category ? `<span class="card-category">${escapeHtml(item.category.replace(/^(?:💡|🛠\uFE0F?|🚀|📦)\s*/u, ''))}</span>` : '';
           const evidenceHtml = item.evidence ? `<span class="meta-dot">·</span><span>${escapeHtml(item.evidence)}</span>` : '';
           const linkHref = safeUrl(item.url);
           const linkHtml = linkHref !== '#'
