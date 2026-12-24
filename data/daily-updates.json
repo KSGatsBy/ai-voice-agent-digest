@@ -1,5 +1,277 @@
 {
   "schema_version": "1.0",
-  "updated_at": null,
-  "daily": {}
+  "updated_at": "2026-12-24T02:50:13.679Z",
+  "daily": {
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "title": "AI 语音与 Voice Agent 行业深度日报 (2026-12-24)",
+      "summary": [
+        "【2026-12-24 产品体验】语音产品的交互边界正在从听写和转写扩展到语音驱动桌面操作；相关研究聚焦全双工、实时感知与不中断地调整 Agent 行为。",
+        "【2026-12-24 模型技术】多语言语料建设、语音决策评测与 TTS 推理加速是候选素材中的技术重点；CROWS 公布了覆盖 16 种语言的大规模语音数据集。",
+        "【2026-12-24 商业与场景】LiveKit Agents 新增实时语音对话插件，Product Hunt 候选中也有 Mac 静音听写、语音控制 Mac 和实时 AI 辅导等语音应用。"
+      ],
+      "product_takeaway": [
+        "体验优化：关注语音输入从“识别文本”延伸到“理解任务并采取行动”，同时将实时打断、语音反馈和任务上下文纳入端到端体验设计。",
+        "模型技术：多语言数据质量、低延迟推理和面向决策的评测值得持续跟踪；端侧语音能力还应结合本地运行与隐私诉求验证。",
+        "场景扩展：可参考桌面语音控制、静音听写和实时辅导等场景，探索语音输入在日语及多语言使用环境中的任务化价值。"
+      ],
+      "highlights": [
+        {
+          "id": 1,
+          "title": "CROWS 发布覆盖 16 种语言的开放语音语料与整理框架",
+          "category": "🛠 技术创新类",
+          "keywords": [
+            "#多语言ASR",
+            "#语音数据集",
+            "#数据质量"
+          ],
+          "summary": "CROWS 是一个覆盖 16 种语言的多语言语音数据集，并提供用于分析奖励机制下提示朗读对大规模语音质量影响的整理框架。公开数据约含 82.1 万条语音、约 8,000 小时音频，来自约 4.6 万个贡献者档案。该语料由 547 万条初始语音中筛选整理而来。",
+          "deep_insight": {
+            "tech": "【核心特点】：素材将数据规模与众包提示朗读对语音质量的影响分析结合，强调数据整理机制本身也是多语言语音训练的重要环节。➔ 【Simeji落地启发】：评估日语及多语言 ASR 时，可把录音任务、激励方式和贡献者分布纳入数据质量审查，而不只关注语料数量。"
+          },
+          "source": "arXiv eess.AS (Audio & Speech)",
+          "evidence": "arXiv 新论文摘要披露：16 种语言、约 821k 条语音、约 8k 小时音频。",
+          "url": "https://arxiv.org/abs/2612.36307"
+        },
+        {
+          "id": 2,
+          "title": "Skydive-Neo 探索开源原生全双工语音电脑操作 Agent",
+          "category": "🚀 场景拓展类",
+          "keywords": [
+            "#全双工语音",
+            "#桌面Agent",
+            "#语音打断"
+          ],
+          "summary": "论文聚焦原生全双工电脑操作 Agent，目标是让系统在监听语音、感知实时 GUI 和执行操作之间不再受轮次等待限制。摘要指出，这类交互允许用户在任务执行过程中进行语音引导，并将其作为开放实现方向进行探索。候选摘要未提供该系统的性能指标或实验结果。",
+          "deep_insight": {
+            "scenario": "【核心特点】：交互目标从“说完一句、等待回应”转向边听、边感知界面、边执行，并允许用户在任务中途调整指令。➔ 【Simeji落地启发】：可将可打断性作为语音输入和助手交互的体验指标，明确用户插话后识别、取消当前动作与恢复任务的行为规则。"
+          },
+          "source": "arXiv cs.SD (Sound)",
+          "evidence": "arXiv 新论文摘要介绍原生全双工语音电脑操作 Agent 的交互方向。",
+          "url": "https://arxiv.org/abs/2612.36607"
+        },
+        {
+          "id": 3,
+          "title": "LiveKit Agents 1.9.7 增加实时语音对话插件",
+          "category": "🛠 技术创新类",
+          "keywords": [
+            "#VoiceAgent",
+            "#实时对话",
+            "#工具调用"
+          ],
+          "summary": "LiveKit Agents 1.9.7 新增 PolyAI Dialog-RSN-1 插件，支持带知识主题和工具调用的实时语音对话。该版本还列出 VLM Run 的实时视觉能力及网关聊天补全接入。候选材料未提供语音延迟、识别准确率或用户规模数据。",
+          "deep_insight": {
+            "tech": "【核心特点】：更新将实时语音对话与知识主题、工具调用集成到 Agent 插件层，体现语音 Agent 从语音问答向任务执行能力延伸。➔ 【Simeji落地启发】：可参考插件化集成方式，把语音识别、领域知识和工具执行拆分为可组合能力，并单独验证实时交互链路。"
+          },
+          "source": "GitHub Releases (livekit/agents)",
+          "evidence": "livekit/agents 发布 livekit-agents@1.9.7；发行说明列出 PolyAI Dialog-RSN-1 插件。",
+          "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7"
+        },
+        {
+          "id": 4,
+          "title": "SpeechDecisionBench 将语音评测扩展到结构化决策",
+          "category": "🛠 技术创新类",
+          "keywords": [
+            "#语音评测",
+            "#SpeechToDecision",
+            "#VoiceAgent"
+          ],
+          "summary": "SpeechDecisionBench 针对语音系统“听懂后采取决策”的能力提出评测基准，而非只评估识别、情绪或音质。任务将语音音频与预设问题映射为一种结构化结果，包括二元判断、选项选择或序数评分。摘要说明该基准为全合成数据。",
+          "deep_insight": {
+            "tech": "【核心特点】：评测目标从转写是否准确扩展到语音输入是否支持正确决策，输出形式也被限制为明确的结构化结果。➔ 【Simeji落地启发】：在输入法语音场景中，可补充评估实体、意图及操作选择等下游任务表现，避免仅用字错率代表整体体验。"
+          },
+          "source": "arXiv eess.AS (Audio & Speech)",
+          "evidence": "arXiv 摘要说明基准覆盖二元判断、选项选择和序数评分，数据为合成数据。",
+          "url": "https://arxiv.org/abs/2612.36113"
+        }
+      ],
+      "competitor_updates": [
+        {
+          "product": "LiveKit Agents",
+          "title": "LiveKit Agents 1.9.7 新增 PolyAI 实时语音对话插件",
+          "date": "2026-12-24",
+          "published_at": "2026-12-22",
+          "summary": "LiveKit Agents 1.9.7 增加 PolyAI Dialog-RSN-1 插件，支持带知识主题和工具调用的实时语音对话。发行说明还提及 VLM Run 的实时视觉接入。",
+          "insight": {
+            "tech": "可借鉴其通过插件接入实时语音对话与工具调用的组合方式；Simeji 可优先验证识别、知识检索和动作执行之间的集成边界。"
+          },
+          "source": "GitHub Releases (livekit/agents)",
+          "priority": 8,
+          "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7"
+        }
+      ],
+      "thematic": [
+        {
+          "topic": "ASR 与多语言数据质量",
+          "topic_insight": "多语言语音能力不仅依赖语料规模，也需要审视采集与整理机制对训练数据质量的影响。",
+          "items": [
+            {
+              "title": "CROWS 多语言语料及众包整理框架",
+              "summary": "CROWS 覆盖 16 种语言，公开语料约有 821k 条语音、约 8k 小时音频，来自约 46k 个贡献者档案。其整理过程从 5.47M 条初始语音中筛选数据，并分析奖励式提示朗读对语音质量的影响。",
+              "keywords": [
+                "#多语言语音",
+                "#语料整理"
+              ],
+              "insight": {
+                "tech": "针对日语及多语言语音输入，可将采集任务设计、贡献者分布和筛选流程纳入数据质量评估。"
+              },
+              "url": "https://arxiv.org/abs/2612.36307"
+            },
+            {
+              "title": "浏览器本地运行 Whisper 的免费语音转文字项目",
+              "summary": "该 Show HN 项目介绍在浏览器本地运行 Whisper 的免费语音转文字工具。候选素材只提供标题与 Hacker News 讨论链接，没有披露实现方式、支持语言或识别指标。",
+              "keywords": [
+                "#Whisper",
+                "#浏览器端",
+                "#本地转写"
+              ],
+              "insight": {
+                "ux": "可关注用户对浏览器端本地转写的隐私与免安装需求；在缺乏技术细节时，不宜据此判断性能或兼容性。"
+              },
+              "url": "https://github.com/web-free-site/free-speech-to-text"
+            }
+          ]
+        },
+        {
+          "topic": "Voice Agent 与实时交互",
+          "topic_insight": "语音 Agent 的发展方向从轮次式问答延伸到实时感知、执行和任务中途语音引导。",
+          "items": [
+            {
+              "title": "Skydive-Neo 原生全双工语音电脑操作 Agent",
+              "summary": "论文提出开源原生全双工语音电脑操作 Agent 的方向，强调系统可同时监听语音、感知实时 GUI 并执行操作。摘要未提供具体性能数据。",
+              "keywords": [
+                "#全双工",
+                "#电脑操作"
+              ],
+              "insight": {
+                "scenario": "在设计语音助手时，可关注用户插话和中途改令时，系统能否及时停止当前动作并保留任务上下文。"
+              },
+              "url": "https://arxiv.org/abs/2612.36607"
+            },
+            {
+              "title": "LiveKit Agents 增加实时语音对话与工具调用接入",
+              "summary": "LiveKit Agents 1.9.7 新增 PolyAI Dialog-RSN-1 插件，支持带知识主题和工具调用的实时语音对话。发行说明同时列出 VLM Run 实时视觉能力接入。",
+              "keywords": [
+                "#实时语音",
+                "#工具调用"
+              ],
+              "insight": {
+                "tech": "可将实时语音、领域知识和工具调用视为可组合模块，分别验证端到端对话体验与任务执行效果。"
+              },
+              "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7"
+            }
+          ]
+        },
+        {
+          "topic": "TTS 推理与语音生成",
+          "topic_insight": "TTS 推理加速需要在候选 token 接受率、生成分布与输出质量之间进行权衡。",
+          "items": [
+            {
+              "title": "RAPID 探索 KL 约束下的 TTS 投机解码接受策略",
+              "summary": "RAPID 研究 LLM 式 TTS 中的投机解码问题：严格验证可能导致草稿 token 接受率偏低，而放宽验证又可能使输出分布偏离目标模型。论文提出带目标轨迹蒸馏的 KL 约束接受方法；候选摘要没有给出具体加速倍数或实验结果。",
+              "keywords": [
+                "#TTS",
+                "#投机解码"
+              ],
+              "insight": {
+                "tech": "可将推理速度与生成质量共同纳入评测，避免只追求吞吐而忽略语音生成分布及听感变化。"
+              },
+              "url": "https://arxiv.org/abs/2612.36890"
+            }
+          ]
+        }
+      ],
+      "github_top5": [
+        {
+          "repo": "debpalash/VoiceStudio",
+          "name": "debpalash/VoiceStudio",
+          "position": "项目自述为全本地开源语音工具，覆盖语音克隆、语音设计、视频配音、听写、转录和有声书制作。候选摘要称其面向 646 种语言。",
+          "pain_point": "面向希望在本地工作流中完成多类语音生成与转写任务的用户。",
+          "platform": "Python；项目自述为本地运行，具体操作系统支持未在候选摘要中说明。",
+          "evidence": "★134758；候选抓取标注日期为 2026-12-24，未提供最近提交或版本信息。",
+          "user_reason": "在一个开源项目中覆盖语音克隆、配音、听写和转录等多种语音工作流。",
+          "discussion": "候选素材未提供社区讨论内容；项目摘要突出全本地、多语言和多功能定位。",
+          "url": "https://github.com/debpalash/VoiceStudio"
+        },
+        {
+          "repo": "OpenWhispr/openwhispr",
+          "name": "OpenWhispr/openwhispr",
+          "position": "跨平台语音转文字听写应用，支持本地 Nvidia Parakeet/Whisper 模型，也可使用云端模型并自带 API Key。",
+          "pain_point": "为需要语音听写、同时希望选择本地或云端识别方式的用户提供工具。",
+          "platform": "跨平台；候选摘要列出 Linux、macOS 和 Windows，项目语言为 JavaScript。",
+          "evidence": "★14046；候选抓取标注日期为 2026-12-24，未提供最近提交或版本信息。",
+          "user_reason": "本地模型、云端模型和 BYOK 选项兼顾隐私选择与模型使用灵活性。",
+          "discussion": "候选摘要强调隐私优先及跨平台支持，未提供具体社区讨论内容。",
+          "url": "https://github.com/OpenWhispr/openwhispr"
+        },
+        {
+          "repo": "saadkamal/opensky",
+          "name": "saadkamal/opensky",
+          "position": "开源桌面 Agent，可通过语音或文本控制桌面，并可使用 ChatGPT 或 Gemini Live；摘要还称可通过 Ollama 与 Whisper 离线运行。",
+          "pain_point": "为希望用语音或文本执行桌面控制、并选择在线或离线运行方式的用户提供替代方案。",
+          "platform": "macOS、Windows、Linux；项目语言为 JavaScript。",
+          "evidence": "★7883；候选抓取标注日期为 2026-12-24，未提供最近提交或版本信息。",
+          "user_reason": "支持语音桌面控制，并提供云端模型和 Ollama/Whisper 离线运行选项。",
+          "discussion": "候选摘要突出桌面自动化、语音控制和离线运行，未提供具体社区讨论内容。",
+          "url": "https://github.com/saadkamal/opensky"
+        },
+        {
+          "repo": "NVIDIA-NeMo/Speech",
+          "name": "NVIDIA-NeMo/Speech",
+          "position": "面向研究者和开发者的生成式 AI 框架，覆盖自动语音识别、文本转语音及其他 Speech AI 能力。",
+          "pain_point": "为语音 AI 研究与开发提供涵盖 ASR、TTS 等任务的框架基础。",
+          "platform": "Python；候选摘要未具体列出操作系统支持。",
+          "evidence": "★18869；候选抓取标注日期为 2026-12-24，未提供最近提交或版本信息。",
+          "user_reason": "可在同一框架定位下开展 ASR、TTS、语音翻译与说话人相关开发。",
+          "discussion": "候选材料未提供社区讨论内容；项目摘要强调面向研究者和开发者的可扩展框架。",
+          "url": "https://github.com/NVIDIA-NeMo/Speech"
+        },
+        {
+          "repo": "tarpetos/mimvox",
+          "name": "tarpetos/mimvox",
+          "position": "本地语音克隆与配音项目，摘要称可在个人电脑上克隆用户自己的声音，以 70 种语言朗读文本并制作视频配音。",
+          "pain_point": "满足希望本地生成多语言语音、并以自己的声音制作配音的需求。",
+          "platform": "Rust；候选摘要强调本地运行，但未列出具体操作系统。",
+          "evidence": "★2725；候选抓取标注日期为 2026-12-24，未提供最近提交或版本信息。",
+          "user_reason": "多语言语音生成、声音克隆与视频配音集中于本地工作流。",
+          "discussion": "候选摘要强调本地运行和 70 种语言，未提供具体社区讨论内容。",
+          "url": "https://github.com/tarpetos/mimvox"
+        }
+      ],
+      "product_hunt_top5": [
+        {
+          "name": "Speechless",
+          "position": "Product Hunt 候选将其描述为 Mac 的 Silent Dictation 产品。",
+          "pain_point": "为希望在 Mac 上进行静音听写的用户提供语音输入产品。",
+          "platform": "Mac；候选摘要未提供更多平台信息。",
+          "evidence": "Product Hunt 候选发布于 2026-12-22；材料未提供排名、投票数或讨论内容。",
+          "user_reason": "产品定位直接聚焦 Mac 静音听写这一语音输入场景。",
+          "discussion": "候选材料仅提供产品简介和讨论链接，未提供具体讨论内容。",
+          "url": "https://www.producthunt.com/products/speechless-2"
+        },
+        {
+          "name": "Tesla Dive",
+          "position": "Product Hunt 候选将其描述为可从 Tesla 通过触控或语音控制 Mac 的产品。",
+          "pain_point": "连接车载使用场景与 Mac 控制，减少用户直接操作电脑的需要。",
+          "platform": "Tesla 与 Mac；候选材料未说明具体兼容车型或系统版本。",
+          "evidence": "Product Hunt 候选发布于 2026-12-19；材料未提供排名、投票数或讨论内容。",
+          "user_reason": "为希望在 Tesla 场景中通过触控或语音控制 Mac 的用户提供入口。",
+          "discussion": "候选材料仅提供产品简介和讨论链接，未提供具体讨论内容。",
+          "url": "https://www.producthunt.com/products/tesla-dive"
+        },
+        {
+          "name": "YoLearn Live Tutor",
+          "position": "Product Hunt 候选将其描述为可对话、绘图并根据教材教学的实时 AI tutor。",
+          "pain_point": "为教材学习提供结合语音交流和视觉讲解的实时辅导方式。",
+          "platform": "候选材料未说明平台。",
+          "evidence": "Product Hunt 候选发布于 2026-12-18；材料未提供排名、投票数或讨论内容。",
+          "user_reason": "将实时对话、绘图讲解与教材内容结合，服务学习辅导场景。",
+          "discussion": "候选材料仅提供产品简介和讨论链接，未提供具体讨论内容。",
+          "url": "https://www.producthunt.com/products/yolearn-voice-tutor"
+        }
+      ],
+      "generated_at": "2026-12-24T02:50:13.679Z",
+      "generated_by": "github-actions (gbu-azure-gpt-6-luna)"
+    }
+  }
 }
