@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-24T02:50:13.679Z",
+  "updated_at": "2026-12-25T06:39:07.497Z",
   "daily": {
     "2026-12-24": {
       "date": "2026-12-24",
@@ -271,6 +271,259 @@
         }
       ],
       "generated_at": "2026-12-24T02:50:13.679Z",
+      "generated_by": "github-actions (gbu-azure-gpt-6-luna)"
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "title": "AI 语音与 Voice Agent 行业深度日报 (2026-12-25)",
+      "summary": [
+        "【2026-12-25 产品体验】语音产品的体验方向涵盖连续语音交互、发音反馈和日语语音合成；今日素材提供了相关研究与开源项目线索，但未提供用户测试或产品效果数据。",
+        "【2026-12-25 模型技术】研究素材涉及冻结文本大模型上的语音处理、语音克隆在噪声环境中的可懂度评估，以及基于预训练语音模型的免训练发音评估。",
+        "【2026-12-25 商业与场景】开源项目显示离线语音能力仍覆盖手机、边缘设备等场景；今日候选中没有可确认的 Product Hunt 新发布语音产品。"
+      ],
+      "product_takeaway": [
+        "体验优化：探索将发音评估作为输入后的可选反馈，并以候选研究中的准确度、流利度和韵律维度作为评估参考，不将其视为已验证的产品效果。",
+        "模型技术：关注连续语音处理与轻量化适配的组合，同时围绕噪声条件验证语音克隆输出的可懂度。",
+        "场景扩展：评估本地运行的 ASR、VAD 与 TTS 能力，以及日语 TTS 的音色设计和风格控制对 Simeji 多语言体验的适配价值。"
+      ],
+      "highlights": [
+        {
+          "id": 1,
+          "title": "SherryOmni 探索单 GPU 参数高效适配语音对话",
+          "category": "🛠 技术创新类",
+          "keywords": [
+            "#语音对话",
+            "#参数高效适配",
+            "#连续语音"
+          ],
+          "summary": "SherryOmni 论文介绍了一种面向口语对话的参数高效适配方案，在一块 RTX PRO 6000 Blackwell GPU 上适配了 14.95M 个语音接口参数，并冻结此前适配的 Qwen4-35B-A3B。摘要称其可处理连续语音，不经过中间转录文本，并仅对可见答案进行语音输出。候选摘要还提及 BF16、FP8 与 NVFP4 构建版本，但未提供完整性能对比数据。",
+          "deep_insight": {
+            "tech": "【核心特点】：通过冻结较大的文本模型、只适配语音接口参数，尝试降低语音对话适配成本并保留连续语音输入路径。➔【Simeji落地启发】：可关注语音输入从转写式交互走向连续语音理解的架构趋势；落地决策仍需结合实际延迟、准确率和端侧资源测试。"
+          },
+          "source": "arXiv eess.AS (Audio & Speech)",
+          "evidence": "arXiv:2612.40932v1；摘要提及 14.95M 参数与单块 RTX PRO 6000 Blackwell GPU。",
+          "url": "https://arxiv.org/abs/2612.40932"
+        },
+        {
+          "id": 2,
+          "title": "研究比较开源语音克隆在噪声中的可懂度",
+          "category": "🛠 技术创新类",
+          "keywords": [
+            "#语音克隆",
+            "#噪声鲁棒性",
+            "#可懂度评估"
+          ],
+          "summary": "这项研究考察语音克隆在噪声环境中的可懂度收益能否推广到开源系统。研究比较了四种开源语音克隆系统、十名说话人和四种噪声水平，并在系统内对比零样本生成与说话人专属微调。候选摘要未提供具体实验结果，因此不能据此判断哪种系统或设置表现更好。",
+          "deep_insight": {
+            "tech": "【核心特点】：研究将系统类型、说话人数量、噪声水平和微调方式纳入比较，关注克隆语音在真实听音条件下的可懂度。➔【Simeji落地启发】：评估 TTS 或音色能力时，可将噪声环境和不同说话人纳入测试设计，并区分零样本与微调设置。"
+          },
+          "source": "arXiv eess.AS (Audio & Speech)",
+          "evidence": "arXiv:2612.40385v1；摘要列明四个开源系统、十名说话人及四种噪声水平。",
+          "url": "https://arxiv.org/abs/2612.40385"
+        },
+        {
+          "id": 3,
+          "title": "预训练语音模型用于免训练发音评估",
+          "category": "🛠 技术创新类",
+          "keywords": [
+            "#发音评估",
+            "#语音学习",
+            "#零样本"
+          ],
+          "summary": "论文研究预训练口语模型能否在不进行任务训练的情况下，为第二语言发音评估提供信号。研究考察 GSLM、TWIST、TASLM 和 Flow-SLM 四个模型，并将基于似然的分数与人工标注进行关联分析。评估维度包括准确度、流利度和韵律；候选摘要没有给出完整结果。",
+          "deep_insight": {
+            "tech": "【核心特点】：尝试直接利用预训练语音模型的分数开展发音评估，并以三类发音维度对照人工标注。➔【Simeji落地启发】：可将轻量发音反馈作为语音输入的可选增值方向，但需要先验证模型分数与日语学习者实际反馈之间的相关性。"
+          },
+          "source": "arXiv eess.AS (Audio & Speech)",
+          "evidence": "arXiv:2612.40516v1；摘要列出四个模型及准确度、流利度、韵律三个评估维度。",
+          "url": "https://arxiv.org/abs/2612.40516"
+        },
+        {
+          "id": 4,
+          "title": "Irodori-TTS 提供日语语音合成与风格控制方向",
+          "category": "💡 产品体验提升",
+          "keywords": [
+            "#日语TTS",
+            "#音色设计",
+            "#风格控制"
+          ],
+          "summary": "Irodori-TTS 是一个基于 Flow Matching 的日语文本转语音项目，项目描述提及 Voice Design 与 Style Control。候选素材未说明其具体音质、延迟、部署要求或语言覆盖范围。GitHub 搜索条目显示该项目有 2,053 颗 Star。",
+          "deep_insight": {
+            "ux": "【核心特点】：项目将日语 TTS 与音色设计、风格控制作为定位重点。➔【Simeji落地启发】：可据此关注日语语音输出中的音色与表达风格选择；是否适合产品集成，仍需验证模型许可、音质和设备端成本。"
+          },
+          "source": "GitHub Search API",
+          "evidence": "候选条目显示 ★2053；项目描述为基于 Flow Matching 的日语 TTS，并提及 Voice Design 和 Style Control。",
+          "url": "https://github.com/Aratako/Irodori-TTS"
+        }
+      ],
+      "competitor_updates": [
+        {
+          "product": "LiveKit Agents",
+          "title": "LiveKit Agents 2.0.0b3 增加电话应答机检测与 IVR 导航能力",
+          "date": "2026-12-25",
+          "published_at": "2026-12-19",
+          "summary": "LiveKit Agents 2.0.0b3 的发布说明提及可在外呼 SIP 通话中识别首段问候是否来自应答机，并支持根据 machine-ivr 判定启动 IVR 导航。说明还称可以不运行应答机检测而直接启动导航。",
+          "insight": {
+            "scenario": "电话语音 Agent 的外呼流程需要处理应答机和 IVR 分支。Simeji 可将这类流程能力作为语音 Agent 场景扩展的参考，但候选素材没有提供其识别效果或产品采用数据。"
+          },
+          "source": "GitHub Releases (livekit/agents)",
+          "priority": 8,
+          "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3"
+        }
+      ],
+      "thematic": [
+        {
+          "topic": "语音对话与发音评估",
+          "topic_insight": "研究同时探索不依赖中间转录的连续语音对话和利用预训练模型进行发音评估，但候选摘要未给出足以判断实际效果的完整指标。",
+          "items": [
+            {
+              "title": "SherryOmni 进行参数高效的连续语音对话适配",
+              "summary": "该研究在冻结 Qwen4-35B-A3B 的基础上适配语音接口参数，摘要称模型可处理连续语音且不经过中间转录文本。摘要报告了 14.95M 个适配参数和单 GPU 设置，但没有提供完整性能对比。",
+              "keywords": [
+                "#连续语音",
+                "#口语对话"
+              ],
+              "insight": {
+                "tech": "关注连续语音输入与文本模型适配的结合；用于产品前应验证延迟、识别可靠性和计算资源需求。"
+              },
+              "url": "https://arxiv.org/abs/2612.40932"
+            },
+            {
+              "title": "使用预训练口语模型探索免训练发音评估",
+              "summary": "研究比较四个预训练语音模型的似然分数与人工标注，评估准确度、流利度和韵律三个维度。候选摘要未提供完整实验结论。",
+              "keywords": [
+                "#发音评估",
+                "#预训练语音模型"
+              ],
+              "insight": {
+                "ux": "可将发音反馈作为语音输入体验的探索方向，并通过目标语言和学习者群体的人工标注验证有效性。"
+              },
+              "url": "https://arxiv.org/abs/2612.40516"
+            }
+          ]
+        },
+        {
+          "topic": "TTS 与语音克隆",
+          "topic_insight": "今日素材分别从噪声环境可懂度评估和日语 TTS 音色、风格控制切入，提示语音合成评估不能只关注生成本身。",
+          "items": [
+            {
+              "title": "比较开源语音克隆在多种噪声条件下的可懂度",
+              "summary": "研究比较四种开源系统、十名说话人和四种噪声水平，并考察零样本生成与说话人专属微调。候选摘要没有披露具体结果。",
+              "keywords": [
+                "#语音克隆",
+                "#噪声鲁棒性"
+              ],
+              "insight": {
+                "tech": "为 TTS 评估加入不同噪声和说话人条件，并明确区分零样本生成与微调结果。"
+              },
+              "url": "https://arxiv.org/abs/2612.40385"
+            },
+            {
+              "title": "Irodori-TTS 面向日语合成提供音色与风格控制",
+              "summary": "该项目描述为基于 Flow Matching 的日语 TTS，并提及 Voice Design 和 Style Control。候选素材未提供音质、性能或许可细节。",
+              "keywords": [
+                "#日语TTS",
+                "#风格控制"
+              ],
+              "insight": {
+                "ux": "日语 TTS 的音色与风格选择可作为本地化体验设计的参考；集成前需核实许可和设备端表现。"
+              },
+              "url": "https://github.com/Aratako/Irodori-TTS"
+            }
+          ]
+        },
+        {
+          "topic": "端侧与离线语音引擎",
+          "topic_insight": "开源项目提供了覆盖离线语音任务与多种硬件平台的候选基础，具体端侧效果仍需依据目标设备测试。",
+          "items": [
+            {
+              "title": "sherpa-onnx 覆盖离线 ASR、TTS、VAD 等语音任务",
+              "summary": "项目描述列出语音转文字、TTS、说话人分离、语音增强、源分离和 VAD，并注明可离线运行。其平台范围包括 Android、iOS、HarmonyOS、Raspberry Pi、RISC-V 和多类服务器。",
+              "keywords": [
+                "#离线语音",
+                "#ASR",
+                "#VAD"
+              ],
+              "insight": {
+                "tech": "可作为评估离线语音输入与端侧 VAD 的技术候选，需按 Simeji 支持的平台验证模型、许可和性能。"
+              },
+              "url": "https://github.com/k2-fsa/sherpa-onnx"
+            },
+            {
+              "title": "audio.cpp 提供无 Python 依赖的 C++ 音频推理引擎",
+              "summary": "项目描述称其以 ggml 为基础，使用纯 C++ 推理，并支持 TTS、STT、VAD、语音转换和音乐生成等任务。候选资料还提及针对性能进行优化，但没有提供具体基准数据。",
+              "keywords": [
+                "#C++",
+                "#端侧推理",
+                "#VAD"
+              ],
+              "insight": {
+                "tech": "无 Python 依赖的推理路线可供评估端侧集成成本；应通过目标设备基准测试确认速度、内存和模型兼容性。"
+              },
+              "url": "https://github.com/0xShug0/audio.cpp"
+            }
+          ]
+        }
+      ],
+      "github_top5": [
+        {
+          "repo": "k2-fsa/sherpa-onnx",
+          "name": "k2-fsa/sherpa-onnx",
+          "position": "基于 next-gen Kaldi 与 ONNX Runtime 的离线语音工具集，覆盖 ASR、TTS、说话人分离、语音增强、源分离和 VAD。项目描述列出 Android、iOS、HarmonyOS、Raspberry Pi、RISC-V 等平台。",
+          "pain_point": "面向需要在无网络或多类端侧硬件上部署语音处理能力的场景。",
+          "platform": "Android、iOS、HarmonyOS、Raspberry Pi、RISC-V、Linux、macOS、Windows 等；C++。",
+          "evidence": "★16873；GitHub 搜索候选条目标注 2026-12-25。",
+          "user_reason": "同一项目覆盖多类离线语音能力与多种部署平台，可作为端侧语音集成的候选基础。",
+          "discussion": "候选素材未提供具体社区讨论内容。",
+          "url": "https://github.com/k2-fsa/sherpa-onnx"
+        },
+        {
+          "repo": "0xShug0/audio.cpp",
+          "name": "0xShug0/audio.cpp",
+          "position": "以 ggml 驱动的纯 C++ 音频模型推理引擎，项目描述涵盖 TTS、STT、VAD、语音转换和音乐生成。项目强调无需 Python 依赖。",
+          "pain_point": "为希望在 C++ 环境中运行多种音频模型的开发者提供统一推理项目。",
+          "platform": "C++；候选描述提及 Apple Silicon、AMD GPU、Vulkan 等相关支持主题。",
+          "evidence": "★5132；GitHub 搜索候选条目标注 2026-12-25。",
+          "user_reason": "一个项目覆盖多类音频任务且不依赖 Python，可能降低特定原生应用的集成负担。",
+          "discussion": "候选素材未提供具体社区讨论内容。",
+          "url": "https://github.com/0xShug0/audio.cpp"
+        },
+        {
+          "repo": "Aratako/Irodori-TTS",
+          "name": "Aratako/Irodori-TTS",
+          "position": "基于 Flow Matching 的日语文本转语音项目，项目描述提及 Voice Design 与 Style Control。",
+          "pain_point": "面向需要日语语音合成及音色、风格控制能力的开发需求。",
+          "platform": "Python。",
+          "evidence": "★2053；GitHub 搜索候选条目标注 2026-12-25。",
+          "user_reason": "项目定位直接覆盖日语 TTS 和可控语音风格，可供日语语音产品评估。",
+          "discussion": "候选素材未提供具体社区讨论内容。",
+          "url": "https://github.com/Aratako/Irodori-TTS"
+        },
+        {
+          "repo": "off-grid-ai/OGAM",
+          "name": "off-grid-ai/OGAM",
+          "position": "面向手机和 Mac 的离线 AI 项目，描述包含 Whisper 语音转文字、聊天、视觉、工具调用和本地网络服务。项目称可使用 CPU、GPU 或 NPU，且无需账户或 API Key。",
+          "pain_point": "面向希望在本地设备使用语音识别及其他 AI 能力、减少数据离开设备的用户。",
+          "platform": "Android、iOS、macOS；TypeScript。",
+          "evidence": "★3982；GitHub 搜索候选条目标注 2026-12-25。",
+          "user_reason": "在一个移动端和桌面端项目中提供本地 Whisper 语音识别及多种离线 AI 能力。",
+          "discussion": "候选素材未提供具体社区讨论内容。",
+          "url": "https://github.com/off-grid-ai/OGAM"
+        },
+        {
+          "repo": "gufo-org/gufo",
+          "name": "gufo-org/gufo",
+          "position": "面向 AMD Ryzen AI 的开源 AI 引擎，描述涵盖语音及其他模型，并提供 OpenAI 兼容 API、缓存和模型扩展能力。",
+          "pain_point": "为 AMD Ryzen AI 硬件上的本地模型运行和 API 接入提供统一引擎。",
+          "platform": "Linux、Windows；C++；面向 AMD Ryzen AI 系列硬件。",
+          "evidence": "★1760；GitHub 搜索候选条目标注 2026-12-25。",
+          "user_reason": "语音模型与其他模型可在面向 Ryzen AI 的同一引擎中运行，适合评估特定硬件上的本地方案。",
+          "discussion": "候选素材未提供具体社区讨论内容。",
+          "url": "https://github.com/gufo-org/gufo"
+        }
+      ],
+      "product_hunt_top5": [],
+      "generated_at": "2026-12-25T06:39:07.497Z",
       "generated_by": "github-actions (gbu-azure-gpt-6-luna)"
     }
   }
