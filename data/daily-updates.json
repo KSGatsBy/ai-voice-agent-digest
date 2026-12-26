@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T06:39:07.497Z",
+  "updated_at": "2026-12-26T06:22:14.940Z",
   "daily": {
     "2026-12-24": {
       "date": "2026-12-24",
@@ -524,6 +524,271 @@
       ],
       "product_hunt_top5": [],
       "generated_at": "2026-12-25T06:39:07.497Z",
+      "generated_by": "github-actions (gbu-azure-gpt-6-luna)"
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "title": "AI 语音与 Voice Agent 行业深度日报 (2026-12-26)",
+      "summary": [
+        "【2026-12-26 产品体验】候选项目展示了语音能力嵌入会议记录、实时字幕、翻译和多端助手的不同路径；其中 HuiYi 描述了离线会议辅助与双语字幕等功能，rokbot 则包含实时语音和多端客户端。",
+        "【2026-12-26 模型技术】今日候选覆盖 ASR 服务框架、Windows 本地语音转写与翻译，以及 CPU 实时越南语 TTS；soundbox 还将 TTS、音色克隆、音乐和音效生成集成到桌面应用及 API。",
+        "【2026-12-26 商业与场景】候选项目把语音从单一转写扩展至会议辅助、跨语言输入和本地音频创作；Product Hunt 收录的 HeyMint 则定位为驻留在 Mac 刘海区域的开源语音助手。"
+      ],
+      "product_takeaway": [
+        "体验优化：参考 HuiYi 的实时双语字幕、说话人区分与会议问答等组合能力，评估在 Simeji 输入流程中提供语音转写后的即时翻译与整理入口。",
+        "模型技术：对照 sherpa 的语音识别服务定位和 TypeWhisper 的本地转写、翻译方向，关注离线可用性与端侧隐私体验；候选素材未提供两者的准确率或延迟数据。",
+        "场景扩展：留意实时语音助手和本地音频创作工具的场景设计，但将其作为方向参考，不把候选描述之外的性能或用户反馈作为产品结论。"
+      ],
+      "highlights": [
+        {
+          "id": 1,
+          "title": "HuiYi：离线会议助手覆盖实时双语字幕与说话人区分",
+          "category": "💡 产品体验提升",
+          "keywords": [
+            "#离线语音",
+            "#实时字幕",
+            "#会议助手"
+          ],
+          "summary": "HuiYi 被描述为面向 macOS、Windows 和 Android 的免费开源离线 AI 会议助手。功能包括免驱音频采集、实时双语字幕、说话人区分、AI 会议笔记与问答，以及语音回译。候选记录显示该仓库有 463 个 Star。",
+          "deep_insight": {
+            "ux": "【核心特点】：将实时字幕、说话人区分、会议笔记和语音回译组合为会议工作流，并强调离线使用。➔ 【Simeji落地启发】：可探索在语音输入结果旁提供翻译与摘要等后续操作，并明确提示本地处理能力；素材未提供其识别效果或延迟指标。"
+          },
+          "source": "GitHub Search API",
+          "evidence": "仓库描述列出离线会议功能及 macOS、Windows、Android 支持；⭐ 463。",
+          "url": "https://github.com/LingyiChen-AI/huiyi"
+        },
+        {
+          "id": 2,
+          "title": "TypeWhisper for Windows：本地语音转写与翻译",
+          "category": "💡 产品体验提升",
+          "keywords": [
+            "#Windows",
+            "#本地ASR",
+            "#语音翻译"
+          ],
+          "summary": "TypeWhisper for Windows 的仓库描述定位为本地语音转文字并支持翻译，主题还标注了听写、端侧处理和隐私。候选记录显示该仓库有 275 个 Star。素材未提供模型、识别准确率或运行性能数据。",
+          "deep_insight": {
+            "ux": "【核心特点】：将本地听写与翻译作为同一产品能力呈现。➔ 【Simeji落地启发】：可评估把语音识别与目标语言转换串联成可控流程，并清晰区分本地处理和联网功能。"
+          },
+          "source": "GitHub Search API",
+          "evidence": "仓库描述为 Windows 本地语音转写与翻译；⭐ 275。",
+          "url": "https://github.com/TypeWhisper/typewhisper-win"
+        },
+        {
+          "id": 3,
+          "title": "soundbox：桌面端整合 TTS、音色克隆与音频生成",
+          "category": "🛠 技术创新类",
+          "keywords": [
+            "#TTS",
+            "#音色克隆",
+            "#本地音频"
+          ],
+          "summary": "soundbox 自述为开源音频生成工具，覆盖音效、带歌词音乐、文本转语音和基于开放权重模型的音色克隆。项目提供 Windows、macOS、Linux 桌面应用、HTTP API，以及 49 个工具的 MCP server。候选记录显示该仓库有 602 个 Star。",
+          "deep_insight": {
+            "tech": "【核心特点】：一个项目同时覆盖多类音频生成能力，并提供桌面端、API 和 MCP 工具入口。➔ 【Simeji落地启发】：评估语音输入产品与本地 TTS 或音色能力的组合时，应分别验证授权、隐私与端侧资源要求；候选素材没有给出模型许可细节。"
+          },
+          "source": "GitHub Search API",
+          "evidence": "仓库描述列出 TTS、音色克隆、多平台桌面应用、HTTP API 和 49 个 MCP 工具；⭐ 602。",
+          "url": "https://github.com/mirli-ai/soundbox"
+        },
+        {
+          "id": 4,
+          "title": "rokbot：自托管多端工作空间加入实时语音",
+          "category": "🚀 场景拓展类",
+          "keywords": [
+            "#VoiceAgent",
+            "#自托管",
+            "#多端应用"
+          ],
+          "summary": "rokbot 被描述为自托管的多 Bot AI 工作空间，提供 macOS、Windows、Linux、iOS、Android 和 Web 客户端。功能还包括实时语音、插件、交互画布与远程访问。候选记录显示该仓库有 362 个 Star。",
+          "deep_insight": {
+            "scenario": "【核心特点】：实时语音被放入跨设备、多 Bot 的自托管工作空间，而非单独作为语音应用呈现。➔ 【Simeji落地启发】：可关注用户在不同设备间延续语音交互的需求，并探索输入法语音入口与后续任务的衔接；素材未说明实时语音的具体交互机制。"
+          },
+          "source": "GitHub Search API",
+          "evidence": "仓库描述包含六类客户端、自托管工作空间与实时语音；⭐ 362。",
+          "url": "https://github.com/hongfaqiu/rokbot"
+        },
+        {
+          "id": 5,
+          "title": "sherpa：面向语音识别的服务框架",
+          "category": "🛠 技术创新类",
+          "keywords": [
+            "#ASR",
+            "#语音识别",
+            "#WebSocket"
+          ],
+          "summary": "sherpa 的仓库描述将其定位为语音转文字服务框架，并标注 next-gen Kaldi。主题涵盖 CTC、端到端 ASR、Transducer、C++、Python 与 WebSocket。候选记录显示该仓库有 1,037 个 Star。",
+          "deep_insight": {
+            "tech": "【核心特点】：项目聚焦语音识别服务框架，并覆盖多种 ASR 相关技术标签与 WebSocket。➔ 【Simeji落地启发】：可将服务化接口与流式语音输入架构作为评估方向，同时针对日语口语、混合语言和端点体验单独验证；候选素材未提供这些场景的实测结果。"
+          },
+          "source": "GitHub Search API",
+          "evidence": "仓库描述为 speech-to-text server framework；⭐ 1,037。",
+          "url": "https://github.com/k2-fsa/sherpa"
+        }
+      ],
+      "competitor_updates": [],
+      "thematic": [
+        {
+          "topic": "ASR 与离线语音输入",
+          "topic_insight": "候选项目分别呈现离线会议辅助、Windows 本地转写翻译和语音识别服务框架，适合从工作流、隐私和服务架构三个角度观察。",
+          "items": [
+            {
+              "title": "HuiYi：离线会议助手集成字幕、说话人区分与会议问答",
+              "summary": "项目描述覆盖多端离线会议辅助、实时双语字幕、说话人区分、会议笔记与问答，以及语音回译。仓库候选记录显示有 463 个 Star。",
+              "keywords": [
+                "#离线ASR",
+                "#说话人区分"
+              ],
+              "insight": {
+                "ux": "可参考其将转写与会后整理、翻译等任务衔接的产品组合；具体识别质量和性能仍需独立验证。"
+              },
+              "url": "https://github.com/LingyiChen-AI/huiyi"
+            },
+            {
+              "title": "TypeWhisper for Windows：本地听写并支持翻译",
+              "summary": "仓库将产品定位为 Windows 本地语音转写与翻译，并标注端侧和隐私相关主题。候选记录显示有 275 个 Star。",
+              "keywords": [
+                "#本地听写",
+                "#语音翻译"
+              ],
+              "insight": {
+                "ux": "可参考把听写和翻译作为同一语音流程中的连续能力，并让用户了解处理方式。"
+              },
+              "url": "https://github.com/TypeWhisper/typewhisper-win"
+            }
+          ]
+        },
+        {
+          "topic": "Voice Agent 与多端交互",
+          "topic_insight": "候选资料显示实时语音可被整合进多端自托管助手，也出现驻留于 Mac 刘海区域的语音助手产品定位。",
+          "items": [
+            {
+              "title": "rokbot：多端自托管工作空间包含实时语音",
+              "summary": "项目描述涵盖多 Bot 工作空间、多平台客户端、实时语音、插件与远程访问。候选记录显示有 362 个 Star。",
+              "keywords": [
+                "#实时语音",
+                "#多端Agent"
+              ],
+              "insight": {
+                "scenario": "可关注跨设备语音入口与后续任务工作流的连接方式；候选材料没有进一步说明其语音交互细节。"
+              },
+              "url": "https://github.com/hongfaqiu/rokbot"
+            },
+            {
+              "title": "HeyMint：驻留在 Mac 刘海区域的开源语音助手",
+              "summary": "Product Hunt 候选描述称 HeyMint 是驻留在 Mac 刘海区域的开源语音助手。素材没有提供产品功能细节、用户讨论内容或采用数据。",
+              "keywords": [
+                "#语音助手",
+                "#macOS"
+              ],
+              "insight": {
+                "ux": "可将其作为低打扰语音入口的产品形态参考，但候选资料不足以判断其实际交互效果。"
+              },
+              "url": "https://www.producthunt.com/products/hey-mint"
+            }
+          ]
+        },
+        {
+          "topic": "TTS、音色克隆与端侧生成",
+          "topic_insight": "今日仓库候选包含面向多平台的音频生成套件，以及强调 CPU 实时运行的越南语 TTS 项目。",
+          "items": [
+            {
+              "title": "soundbox：覆盖 TTS、音色克隆与音效生成",
+              "summary": "项目描述包括文本转语音、基于开放权重模型的音色克隆、音乐和音效生成，并提供多平台桌面应用与 HTTP API。候选记录显示有 602 个 Star。",
+              "keywords": [
+                "#TTS",
+                "#音频生成"
+              ],
+              "insight": {
+                "tech": "可观察多种音频能力如何通过桌面端和 API 组合提供；应用于 Simeji 前需核实模型授权和部署条件。"
+              },
+              "url": "https://github.com/mirli-ai/soundbox"
+            },
+            {
+              "title": "ZeroTTS：面向越南语的 CPU 实时零样本 TTS",
+              "summary": "仓库描述将 ZeroTTS 定位为快速、轻量的越南语零样本文本转语音项目，并称可在 CPU 上实时运行。候选记录显示有 376 个 Star。",
+              "keywords": [
+                "#越南语TTS",
+                "#CPU推理"
+              ],
+              "insight": {
+                "tech": "可将轻量 CPU TTS 作为多语言端侧语音合成的观察方向；素材没有给出实时性能测试数值或设备配置。"
+              },
+              "url": "https://github.com/zeroweight-ai/ZeroTTS"
+            }
+          ]
+        }
+      ],
+      "github_top5": [
+        {
+          "repo": "k2-fsa/sherpa",
+          "name": "k2-fsa/sherpa",
+          "position": "面向语音转文字的服务框架，仓库描述标注 next-gen Kaldi。主题覆盖 CTC、端到端 ASR、Transducer，以及 WebSocket。",
+          "pain_point": "为语音识别应用提供服务框架，减少从识别能力到服务接口的搭建工作。",
+          "platform": "C++、Python；仓库主题包含 WebSocket。",
+          "evidence": "⭐ 1,037；候选记录日期 2026-12-26，未提供最近更新日期。",
+          "user_reason": "开发者可关注其服务化定位及多种 ASR 技术主题。",
+          "discussion": "候选素材未提供社区讨论内容。",
+          "url": "https://github.com/k2-fsa/sherpa"
+        },
+        {
+          "repo": "mirli-ai/soundbox",
+          "name": "mirli-ai/soundbox",
+          "position": "开源音频生成工具，覆盖音效、音乐、TTS 和音色克隆，并提供桌面应用、HTTP API 与 MCP server。",
+          "pain_point": "将多种音频生成能力整合到一个跨平台工具中。",
+          "platform": "Windows、macOS、Linux；TypeScript；另提供 HTTP API 与 MCP server。",
+          "evidence": "⭐ 602；候选记录日期 2026-12-26，未提供最近更新日期。",
+          "user_reason": "开发者可通过桌面端、API 或 MCP 工具接入其描述的音频能力。",
+          "discussion": "候选素材未提供社区讨论内容。",
+          "url": "https://github.com/mirli-ai/soundbox"
+        },
+        {
+          "repo": "LingyiChen-AI/huiyi",
+          "name": "LingyiChen-AI/huiyi",
+          "position": "免费开源离线 AI 会议助手，描述包括实时双语字幕、说话人区分、会议笔记与问答、语音回译及 E2EE 同步。",
+          "pain_point": "为会议场景组合离线语音辅助、字幕和会后整理能力。",
+          "platform": "macOS、Windows、Android；C#。",
+          "evidence": "⭐ 463；候选记录日期 2026-12-26，未提供最近更新日期。",
+          "user_reason": "需要离线会议辅助及多平台支持的用户可关注其功能组合。",
+          "discussion": "候选素材未提供社区讨论内容。",
+          "url": "https://github.com/LingyiChen-AI/huiyi"
+        },
+        {
+          "repo": "zeroweight-ai/ZeroTTS",
+          "name": "zeroweight-ai/ZeroTTS",
+          "position": "面向越南语的轻量零样本文本转语音项目，仓库描述称可在 CPU 上实时运行。",
+          "pain_point": "提供无需依赖 GPU 的越南语 TTS 方向。",
+          "platform": "Python；CPU。",
+          "evidence": "⭐ 376；候选记录日期 2026-12-26，未提供最近更新日期。",
+          "user_reason": "关注越南语合成或轻量 CPU 推理的开发者可据此评估。",
+          "discussion": "候选素材未提供社区讨论内容。",
+          "url": "https://github.com/zeroweight-ai/ZeroTTS"
+        },
+        {
+          "repo": "TypeWhisper/typewhisper-win",
+          "name": "TypeWhisper/typewhisper-win",
+          "position": "面向 Windows 的本地语音转写工具，仓库描述同时标注翻译、听写和隐私主题。",
+          "pain_point": "面向需要本地语音输入并进行翻译的 Windows 用户提供工具。",
+          "platform": "Windows；C#。",
+          "evidence": "⭐ 275；候选记录日期 2026-12-26，未提供最近更新日期。",
+          "user_reason": "有本地听写与翻译需求的用户可关注其端侧定位。",
+          "discussion": "候选素材未提供社区讨论内容。",
+          "url": "https://github.com/TypeWhisper/typewhisper-win"
+        }
+      ],
+      "product_hunt_top5": [
+        {
+          "name": "HeyMint",
+          "position": "Product Hunt 候选描述将 HeyMint 定位为驻留在 Mac 刘海区域的开源语音助手。",
+          "pain_point": "以紧邻屏幕顶部的入口提供语音助手形态；素材未说明具体功能范围。",
+          "platform": "Mac。",
+          "evidence": "Product Hunt 候选记录；素材标注发布时间为 2026-12-24。",
+          "user_reason": "可能适合希望从桌面便捷调用语音助手的用户；候选素材未提供采用数据。",
+          "discussion": "素材提供了讨论链接，但没有讨论内容或用户反馈。",
+          "url": "https://www.producthunt.com/products/hey-mint"
+        }
+      ],
+      "generated_at": "2026-12-26T06:22:14.940Z",
       "generated_by": "github-actions (gbu-azure-gpt-6-luna)"
     }
   }
