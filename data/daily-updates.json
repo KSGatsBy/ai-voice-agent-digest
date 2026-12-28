@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-27T06:12:16.859Z",
+  "updated_at": "2026-12-28T07:07:56.364Z",
   "daily": {
     "2026-12-24": {
       "date": "2026-12-24",
@@ -1049,6 +1049,220 @@
         }
       ],
       "generated_at": "2026-12-27T06:12:16.859Z",
+      "generated_by": "github-actions (gbu-azure-gpt-6-luna)"
+    },
+    "2026-12-28": {
+      "date": "2026-12-28",
+      "title": "AI 语音与 Voice Agent 行业深度日报 (2026-12-28)",
+      "summary": [
+        "【2026-12-28 产品体验】候选素材显示，端侧语音产品覆盖离线 Android TTS 与音色克隆、Windows 离线语音工作室，以及 Mac 本地会议转录等形态。",
+        "【2026-12-28 模型技术】本日语音相关素材包括开源 Voice Agent 平台，以及采用 whisper.cpp、Breeze ASR 25 的本地会议转录方案；候选信息未提供可比较的识别精度或延迟指标。",
+        "【2026-12-28 商业与场景】语音能力延伸至系统级朗读、离线桌面创作与会议记录；候选素材未显示本日有明确的竞品发布或 Product Hunt 语音新品。"
+      ],
+      "product_takeaway": [
+        "体验优化：探索将离线朗读与音色个性化结合，并把语音能力融入输入、阅读等高频入口。",
+        "模型技术：关注端侧 ASR 与 TTS 的轻量部署及本地处理；候选素材没有提供足以支持性能对比的量化数据。",
+        "场景扩展：评估会议转录等长语音场景的需求，同时保持输入法语音输入的快速、低打扰体验。"
+      ],
+      "highlights": [
+        {
+          "id": 1,
+          "title": "VxPipe：开源 Voice Agent 平台出现在 HN",
+          "category": "🚀 场景拓展类",
+          "keywords": [
+            "#VoiceAgent",
+            "#开源",
+            "#实时语音"
+          ],
+          "summary": "VxPipe 以“Open-source voice agents platform”为题出现在 Hacker News。候选素材显示该条于 2026-12-28 发布，获得 4 赞、0 条评论。素材未提供平台的功能、架构或模型细节，因此暂不对其能力作进一步判断。",
+          "deep_insight": {
+            "scenario": "【核心特点】：开源 Voice Agent 平台进入社区视野，但现有候选信息仅能确认其定位与 HN 热度。➔【Simeji落地启发】：持续观察其后续公开的语音交互与集成能力，再评估对输入法语音助手场景的参考价值。"
+          },
+          "source": "Hacker News",
+          "evidence": "HN 4 pts / 0 comments；published 2026-12-28",
+          "url": "https://vxpipe.com/"
+        },
+        {
+          "id": 2,
+          "title": "CloneTTS：Android 离线 TTS 与系统级音色克隆",
+          "category": "💡 产品体验提升",
+          "keywords": [
+            "#Android",
+            "#离线TTS",
+            "#音色克隆"
+          ],
+          "summary": "CloneTTS 将自身定位为轻量级、离线 Android TTS 引擎，支持系统级语音克隆与文本朗读。项目描述提到离线发音人提取和双引擎系统级听书；候选记录显示 968 Stars，日期为 2026-12-28。",
+          "deep_insight": {
+            "ux": "【核心特点】：把离线 TTS、音色个性化与系统级朗读入口结合。➔【Simeji落地启发】：可研究在端侧语音输入之外，提供可选的个性化朗读或听写回读体验；候选素材未提供其质量或资源占用数据。"
+          },
+          "source": "GitHub Search API",
+          "evidence": "★968；候选记录日期 2026-12-28",
+          "url": "https://github.com/sipeter/CloneTTS"
+        },
+        {
+          "id": 3,
+          "title": "Speech Studio：Windows 离线语音工作室",
+          "category": "🛠 技术创新类",
+          "keywords": [
+            "#Windows",
+            "#离线语音",
+            "#ASR",
+            "#TTS"
+          ],
+          "summary": "Speech Studio 面向 Windows，提供离线 AI 语音工作室，描述涵盖克隆与内置音色的 TTS，以及带说话人信息的语音识别。项目强调本地运行、单个原生 exe 且无需 Python；候选记录显示 495 Stars，日期为 2026-12-28。",
+          "deep_insight": {
+            "tech": "【核心特点】：将本地语音识别与语音合成整合为 Windows 原生应用，并强调无需 Python。➔【Simeji落地启发】：端侧语音能力除模型效果外，也应关注安装与启动链路的简化；候选素材未给出该项目的模型指标。"
+          },
+          "source": "GitHub Search API",
+          "evidence": "★495；候选记录日期 2026-12-28",
+          "url": "https://github.com/timoncool/speech-studio"
+        },
+        {
+          "id": 4,
+          "title": "Shiyin：本地优先的 Mac 会议转录与纪要",
+          "category": "🚀 场景拓展类",
+          "keywords": [
+            "#会议转录",
+            "#本地优先",
+            "#说话人识别"
+          ],
+          "summary": "Shiyin 是面向 Mac 的开源会议笔记应用，项目描述称其可在无会议机器人情况下录制 Zoom、Meet 和 Teams，并在设备端使用 whisper.cpp 与 Breeze ASR 25 转录、识别说话人和生成带时间戳的笔记。候选记录显示 253 Stars，日期为 2026-12-28。",
+          "deep_insight": {
+            "scenario": "【核心特点】：将设备端转录、说话人识别与带时间戳的会议笔记组合，并强调不依赖会议机器人。➔【Simeji落地启发】：长语音场景可关注本地处理与转录结果的可回溯性；输入法产品可借鉴其对隐私和结果组织的重视。"
+          },
+          "source": "GitHub Search API",
+          "evidence": "★253；候选记录日期 2026-12-28",
+          "url": "https://github.com/juinwei7/Shiyin"
+        }
+      ],
+      "competitor_updates": [],
+      "thematic": [
+        {
+          "topic": "端侧离线语音与 TTS",
+          "topic_insight": "候选项目把离线语音能力带入移动端与桌面端，并呈现系统级朗读和原生应用两类产品形态。",
+          "items": [
+            {
+              "title": "CloneTTS：Android 离线 TTS 与系统级音色克隆",
+              "summary": "项目描述涵盖离线 Android TTS、音色克隆与系统级文本朗读，并提及离线发音人提取。候选记录为 968 Stars，日期为 2026-12-28。",
+              "keywords": [
+                "#离线TTS",
+                "#Android"
+              ],
+              "insight": {
+                "ux": "可关注系统级入口如何降低用户使用朗读功能的步骤；候选素材没有提供其音色克隆效果数据。"
+              },
+              "url": "https://github.com/sipeter/CloneTTS"
+            },
+            {
+              "title": "Speech Studio：Windows 本地 ASR 与 TTS",
+              "summary": "该 Windows 语音工作室描述包含离线语音识别、说话人信息、TTS 与音色克隆，并强调单个原生 exe、无需 Python。候选记录为 495 Stars，日期为 2026-12-28。",
+              "keywords": [
+                "#Windows",
+                "#本地ASR"
+              ],
+              "insight": {
+                "tech": "产品封装与部署门槛是端侧语音体验的一部分；可将轻量安装和本地运行作为 Simeji 端侧能力评估维度。"
+              },
+              "url": "https://github.com/timoncool/speech-studio"
+            }
+          ]
+        },
+        {
+          "topic": "Voice Agent 平台与对话场景",
+          "topic_insight": "本日出现开源 Voice Agent 平台线索，但候选信息不足以判断其对话、工具调用或实时处理能力。",
+          "items": [
+            {
+              "title": "VxPipe：开源 Voice Agent 平台",
+              "summary": "VxPipe 以开源 Voice Agent 平台的定位发布于 Hacker News，获得 4 赞、0 条评论。候选素材没有提供进一步的功能或技术细节。",
+              "keywords": [
+                "#VoiceAgent",
+                "#开源"
+              ],
+              "insight": {
+                "scenario": "先跟踪项目后续公开的产品能力与实际用例，再判断其对语音输入法内助手场景的参考价值。"
+              },
+              "url": "https://vxpipe.com/"
+            }
+          ]
+        },
+        {
+          "topic": "ASR 与本地会议转录",
+          "topic_insight": "本地会议产品将转录、说话人识别和结果整理组合在同一工作流中，强调设备端处理。",
+          "items": [
+            {
+              "title": "Shiyin：设备端会议转录与时间戳笔记",
+              "summary": "Shiyin 描述了使用 whisper.cpp 与 Breeze ASR 25 在设备端转录会议，并识别说话人、生成带时间戳的笔记。项目面向 Mac，并称可在 Zoom、Meet 和 Teams 场景下无会议机器人录制。",
+              "keywords": [
+                "#会议转录",
+                "#whispercpp"
+              ],
+              "insight": {
+                "ux": "长语音产品可把转录结果与时间戳、说话人信息组织起来，同时将本地处理作为隐私体验的一部分。"
+              },
+              "url": "https://github.com/juinwei7/Shiyin"
+            }
+          ]
+        }
+      ],
+      "github_top5": [
+        {
+          "repo": "speaches-ai/speaches",
+          "name": "speaches-ai/speaches",
+          "position": "Python 项目，仓库主题包含 faster-whisper、OpenAI Whisper、转写与 Whisper 翻译，并列有 Docker 相关主题。候选素材未提供更详细的部署或 API 行为说明。",
+          "pain_point": "面向希望使用 Whisper 相关能力进行语音转写或翻译的开发者。",
+          "platform": "Python；仓库主题包含 Docker 与 Docker Compose",
+          "evidence": "★3836；候选记录日期 2026-12-28，未提供最近提交时间",
+          "user_reason": "仓库主题覆盖 Whisper、转写和翻译，可供需要相关语音处理能力的开发者关注。",
+          "discussion": "候选素材未提供社区讨论内容。",
+          "url": "https://github.com/speaches-ai/speaches"
+        },
+        {
+          "repo": "sipeter/CloneTTS",
+          "name": "sipeter/CloneTTS",
+          "position": "轻量级离线 Android TTS 项目，描述包括系统级语音克隆、离线发音人提取与文本朗读。",
+          "pain_point": "面向希望在 Android 本地使用 TTS 与个性化音色的用户。",
+          "platform": "Android；项目语言标记为 Multi-language",
+          "evidence": "★968；候选记录日期 2026-12-28，未提供最近提交时间",
+          "user_reason": "将离线朗读和音色个性化结合，适合关注移动端本地 TTS 的用户。",
+          "discussion": "候选素材未提供社区讨论内容。",
+          "url": "https://github.com/sipeter/CloneTTS"
+        },
+        {
+          "repo": "timoncool/speech-studio",
+          "name": "timoncool/speech-studio",
+          "position": "面向 Windows 的离线语音工作室，描述包括带说话人信息的语音识别、克隆及内置音色 TTS，并强调原生 exe 与无需 Python。",
+          "pain_point": "面向需要在 Windows 本地完成语音识别和合成的用户。",
+          "platform": "Windows；Rust",
+          "evidence": "★495；候选记录日期 2026-12-28，未提供最近提交时间",
+          "user_reason": "离线运行和单个原生可执行文件的定位，适合重视本地部署与简化安装的用户。",
+          "discussion": "候选素材未提供社区讨论内容。",
+          "url": "https://github.com/timoncool/speech-studio"
+        },
+        {
+          "repo": "juinwei7/Shiyin",
+          "name": "juinwei7/Shiyin",
+          "position": "面向 Mac 的本地优先会议笔记应用，描述使用 whisper.cpp 与 Breeze ASR 25 进行设备端转录，并提供说话人识别和带时间戳的笔记。",
+          "pain_point": "面向需要本地会议录音、转录和整理结果的用户。",
+          "platform": "Mac；候选描述提及 SwiftUI，仓库语言标记为 C#",
+          "evidence": "★253；候选记录日期 2026-12-28，未提供最近提交时间",
+          "user_reason": "将设备端转录与会议笔记流程结合，并描述了无会议机器人的使用方式。",
+          "discussion": "候选素材未提供社区讨论内容。",
+          "url": "https://github.com/juinwei7/Shiyin"
+        },
+        {
+          "repo": "second-state/qwen3_tts_rs",
+          "name": "second-state/qwen3_tts_rs",
+          "position": "使用 Rust 实现 Qwen3 Text-to-Speech 模型推理的项目；候选素材未给出更多模型部署或运行细节。",
+          "pain_point": "面向希望以 Rust 实现 Qwen3 TTS 推理的开发者。",
+          "platform": "Rust",
+          "evidence": "★244；候选记录日期 2026-12-28，未提供最近提交时间",
+          "user_reason": "为关注 Rust 语音合成推理的开发者提供了对应实现方向。",
+          "discussion": "候选素材未提供社区讨论内容。",
+          "url": "https://github.com/second-state/qwen3_tts_rs"
+        }
+      ],
+      "product_hunt_top5": [],
+      "generated_at": "2026-12-28T07:07:56.364Z",
       "generated_by": "github-actions (gbu-azure-gpt-6-luna)"
     }
   }
